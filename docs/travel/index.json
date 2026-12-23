@@ -1,7 +1,17 @@
 [
   {
-    "file": "sign-in.png",
+    "file": "roles.png",
     "step": 1,
+    "caption": "Visitor \u00b7 Pick a role in isolated mode (cc24334)",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "cc24334",
+    "origin": "local PostgreSQL",
+    "sha256": "9532873592f42dc0368a48b575638fde25d19c5583b8e27e8293872ba9028259"
+  },
+  {
+    "file": "sign-in.png",
+    "step": 2,
     "caption": "Visitor \u00b7 Open the local sign-in form",
     "width": 1440,
     "height": 945,
@@ -11,7 +21,7 @@
   },
   {
     "file": "overview.png",
-    "step": 2,
+    "step": 3,
     "caption": "Employee \u00b7 Check the dashboard",
     "width": 1440,
     "height": 945,
@@ -21,7 +31,7 @@
   },
   {
     "file": "create.png",
-    "step": 3,
+    "step": 4,
     "caption": "Employee \u00b7 Start a request",
     "width": 1440,
     "height": 945,
@@ -31,7 +41,7 @@
   },
   {
     "file": "new-travel-request.png",
-    "step": 4,
+    "step": 5,
     "caption": "Employee \u00b7 Estimate the Harbor City trip",
     "width": 1440,
     "height": 945,
@@ -41,7 +51,7 @@
   },
   {
     "file": "add-item.png",
-    "step": 5,
+    "step": 6,
     "caption": "Employee \u00b7 Open expense entry",
     "width": 1440,
     "height": 945,
@@ -51,7 +61,7 @@
   },
   {
     "file": "receipt.png",
-    "step": 6,
+    "step": 7,
     "caption": "Employee \u00b7 Attach a synthetic rail receipt",
     "width": 1440,
     "height": 945,
@@ -61,7 +71,7 @@
   },
   {
     "file": "expense-items.png",
-    "step": 7,
+    "step": 8,
     "caption": "Employee \u00b7 Correct the item to $72.50",
     "width": 1440,
     "height": 945,
@@ -71,7 +81,7 @@
   },
   {
     "file": "submitted.png",
-    "step": 8,
+    "step": 9,
     "caption": "Employee \u00b7 Submit the combined request",
     "width": 1440,
     "height": 945,
@@ -81,7 +91,7 @@
   },
   {
     "file": "manager-queue.png",
-    "step": 9,
+    "step": 10,
     "caption": "Manager \u00b7 Inspect the initial queue before refresh",
     "width": 1440,
     "height": 945,
@@ -91,7 +101,7 @@
   },
   {
     "file": "manager-approval.png",
-    "step": 10,
+    "step": 11,
     "caption": "Manager \u00b7 Review the trip and receipt",
     "width": 1440,
     "height": 945,
@@ -101,7 +111,7 @@
   },
   {
     "file": "revision-note.png",
-    "step": 11,
+    "step": 12,
     "caption": "Manager \u00b7 Ask for revised dates",
     "width": 1440,
     "height": 945,
@@ -111,7 +121,7 @@
   },
   {
     "file": "returned.png",
-    "step": 12,
+    "step": 13,
     "caption": "Employee \u00b7 Read the return reason",
     "width": 1440,
     "height": 945,
@@ -121,7 +131,7 @@
   },
   {
     "file": "correction.png",
-    "step": 13,
+    "step": 14,
     "caption": "Employee \u00b7 Extend the trip by one day",
     "width": 1440,
     "height": 945,
@@ -131,7 +141,7 @@
   },
   {
     "file": "resubmitted.png",
-    "step": 14,
+    "step": 15,
     "caption": "Manager \u00b7 Check the revised request",
     "width": 1440,
     "height": 945,
@@ -141,7 +151,7 @@
   },
   {
     "file": "manager-approved.png",
-    "step": 15,
+    "step": 16,
     "caption": "Employee \u00b7 Confirm routing to Finance",
     "width": 1440,
     "height": 945,
@@ -151,7 +161,7 @@
   },
   {
     "file": "finance-queue.png",
-    "step": 16,
+    "step": 17,
     "caption": "Finance \u00b7 Inspect the initial queue before refresh",
     "width": 1440,
     "height": 945,
@@ -161,7 +171,7 @@
   },
   {
     "file": "finance-approval.png",
-    "step": 17,
+    "step": 18,
     "caption": "Finance \u00b7 Review the revised amount and receipt",
     "width": 1440,
     "height": 945,
@@ -171,7 +181,7 @@
   },
   {
     "file": "request-history.png",
-    "step": 18,
+    "step": 19,
     "caption": "Employee \u00b7 Confirm approval of version two",
     "width": 1440,
     "height": 945,
@@ -181,7 +191,7 @@
   },
   {
     "file": "employee-dashboard.png",
-    "step": 19,
+    "step": 20,
     "caption": "Employee \u00b7 Review the totals",
     "width": 1440,
     "height": 945,
@@ -191,7 +201,7 @@
   },
   {
     "file": "inbox.png",
-    "step": 20,
+    "step": 21,
     "caption": "Employee \u00b7 Check delivered notifications",
     "width": 1440,
     "height": 945,
@@ -201,7 +211,7 @@
   },
   {
     "file": "admin.png",
-    "step": 21,
+    "step": 22,
     "caption": "Admin \u00b7 Inspect policy and account controls",
     "width": 1440,
     "height": 945,
@@ -211,7 +221,7 @@
   },
   {
     "file": "policy-management.png",
-    "step": 22,
+    "step": 23,
     "caption": "Admin \u00b7 Enable a seasonal policy",
     "width": 1440,
     "height": 945,
@@ -221,7 +231,7 @@
   },
   {
     "file": "audit-history.png",
-    "step": 23,
+    "step": 24,
     "caption": "Admin \u00b7 Compare budget and monthly estimates",
     "width": 1440,
     "height": 945,
@@ -231,7 +241,7 @@
   },
   {
     "file": "finance-audit.png",
-    "step": 24,
+    "step": 25,
     "caption": "Admin \u00b7 Locate the finance decision in the audit trail",
     "width": 1440,
     "height": 945,
@@ -241,7 +251,7 @@
   },
   {
     "file": "rejected.png",
-    "step": 25,
+    "step": 26,
     "caption": "Employee \u00b7 Review a separate rejected request",
     "width": 1440,
     "height": 945,
@@ -251,7 +261,7 @@
   },
   {
     "file": "revoked.png",
-    "step": 26,
+    "step": 27,
     "caption": "Employee \u00b7 Refresh after access revocation and receive HTTP 401",
     "width": 1440,
     "height": 945,
@@ -261,7 +271,7 @@
   },
   {
     "file": "mobile-overview.png",
-    "step": 27,
+    "step": 28,
     "caption": "Employee \u00b7 Check the initial dashboard on mobile",
     "width": 390,
     "height": 945,
@@ -271,7 +281,7 @@
   },
   {
     "file": "mobile-trip.png",
-    "step": 28,
+    "step": 29,
     "caption": "Employee \u00b7 Enter the trip on mobile",
     "width": 390,
     "height": 945,
@@ -281,7 +291,7 @@
   },
   {
     "file": "mobile-history.png",
-    "step": 29,
+    "step": 30,
     "caption": "Employee \u00b7 Reopen approved history on mobile",
     "width": 390,
     "height": 945,
@@ -291,7 +301,7 @@
   },
   {
     "file": "mobile-report.png",
-    "step": 30,
+    "step": 31,
     "caption": "Admin \u00b7 Read the budget on mobile",
     "width": 390,
     "height": 945,

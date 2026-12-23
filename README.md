@@ -10,7 +10,11 @@ I’m a software engineer with more than two years of professional experience in
 
 ## Selected projects
 
-**Travel Desk** is an enterprise travel and expense demo covering requests, approvals, simulated booking, reimbursement, and reconciliation. It uses Python and SQLite behind a browser interface, with versioned travel policies and role-specific workflows. [GitHub repository](https://github.com/hwen020/travel-desk-demo) · [Live demo](https://travel-desk-demo.onrender.com/)
+**Travel Desk — Enterprise Travel & Expense Management System with Dual Architecture** compares Microsoft Power Platform with a Node.js and PostgreSQL implementation. Follow a receipt through revision, approval and audit in four authenticated roles. [Walkthrough](https://hwen020.github.io/hwen020/travel.html) · [Source](https://github.com/hwen020/travel-desk-power-platform) · [Local demo](https://github.com/hwen020/travel-desk-power-platform/blob/main/docs/DEMO_DEPLOYMENT.md)
+
+**Messenger** delivers private and group conversations over WebSockets with searchable PostgreSQL history. [Try Messenger](https://hwen020-chatflow-messenger-demo-4olx.onrender.com) · [Walkthrough](https://hwen020.github.io/hwen020/messenger.html) · [Source](https://github.com/hwen020/Chat-Demo/tree/main/apps/messenger)
+
+**AI Chat** streams labeled mock responses over server-sent events. Stop a reply, retry it or reopen a saved conversation. [Try AI Chat](https://hwen020-chatflow-ai-demo-4olx.onrender.com) · [Walkthrough](https://hwen020.github.io/hwen020/ai.html) · [Source](https://github.com/hwen020/Chat-Demo/tree/main/apps/ai-chat)
 
 **Enterprise Operations AI** demonstrates enterprise workflow automation with versioned quotations, rule-based agents, approval gates, and isolated demo sessions. [GitHub repository](https://github.com/hwen020/enterprise-operations-ai) · [Live demo](https://enterprise-operations-ai.onrender.com/)
 
