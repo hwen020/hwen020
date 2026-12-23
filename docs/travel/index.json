@@ -1,0 +1,302 @@
+[
+  {
+    "file": "sign-in.png",
+    "step": 1,
+    "caption": "Visitor \u00b7 Open the local sign-in form",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "d6a971a24391bcb07b3872a6e5433a3b51457276a8957ead10c837418122ba64"
+  },
+  {
+    "file": "overview.png",
+    "step": 2,
+    "caption": "Employee \u00b7 Check the dashboard",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "115852d5dc345a540de3b057b87800ddd6e7e051c4db0878e32a70e8df61ab03"
+  },
+  {
+    "file": "create.png",
+    "step": 3,
+    "caption": "Employee \u00b7 Start a request",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "87eb29310fdabc69b40256214dec32429bca153fba27ce5752301e925bdc7538"
+  },
+  {
+    "file": "new-travel-request.png",
+    "step": 4,
+    "caption": "Employee \u00b7 Estimate the Harbor City trip",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "6b88c968fc1bcfe493439a6802a41638afd3a7af168b678e796c678f79a0f0bc"
+  },
+  {
+    "file": "add-item.png",
+    "step": 5,
+    "caption": "Employee \u00b7 Open expense entry",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "43d61dd4e7026c2c694c76a1103445a53f6aa7615fbc6e8940c1baa50e0072ac"
+  },
+  {
+    "file": "receipt.png",
+    "step": 6,
+    "caption": "Employee \u00b7 Attach a synthetic rail receipt",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "94b3a5eb2568ccf574598c669576d8165f10546b7ee45a042f3ce6bcf889ff40"
+  },
+  {
+    "file": "expense-items.png",
+    "step": 7,
+    "caption": "Employee \u00b7 Correct the item to $72.50",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "c6bcca14b54c796945cbeb75be67b6a3163e1e6cdde0c3ddd6cc3368298708ed"
+  },
+  {
+    "file": "submitted.png",
+    "step": 8,
+    "caption": "Employee \u00b7 Submit the combined request",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "3d76de04783b22a9443ba74fdbd52bf6e31940e11e85581e85bcb250a5706baa"
+  },
+  {
+    "file": "manager-queue.png",
+    "step": 9,
+    "caption": "Manager \u00b7 Inspect the initial queue before refresh",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "5f2f1b3bfa1ae6ab333da794c213c7fb74c0e0e86b9dd7496846c6a6e9031cfc"
+  },
+  {
+    "file": "manager-approval.png",
+    "step": 10,
+    "caption": "Manager \u00b7 Review the trip and receipt",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "8bbedac785bdb3708b4870665dd90854b644f78033837254ed7105a6413851db"
+  },
+  {
+    "file": "revision-note.png",
+    "step": 11,
+    "caption": "Manager \u00b7 Ask for revised dates",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "ca40596da8e08041715a368dbd32965e3c729d6aa60ce9adeab8be7ffd9c158b"
+  },
+  {
+    "file": "returned.png",
+    "step": 12,
+    "caption": "Employee \u00b7 Read the return reason",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "6888e4b81ac781eb3c26b981867dbce06caaf03494d5f600c52c08d0ea3c2b44"
+  },
+  {
+    "file": "correction.png",
+    "step": 13,
+    "caption": "Employee \u00b7 Extend the trip by one day",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "ff38f4bfc4fcfa57bf4d62d01174292e2e511129e80a1b2b135a06206758e29e"
+  },
+  {
+    "file": "resubmitted.png",
+    "step": 14,
+    "caption": "Manager \u00b7 Check the revised request",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "0fcd002d81c3639ad48c50d52504ae972ec99a6554658e6f4e474eb075df25c5"
+  },
+  {
+    "file": "manager-approved.png",
+    "step": 15,
+    "caption": "Employee \u00b7 Confirm routing to Finance",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "a9787ac948b312ece859c94fe5a58d014e6d8827d8cc943409a51708128ad08a"
+  },
+  {
+    "file": "finance-queue.png",
+    "step": 16,
+    "caption": "Finance \u00b7 Inspect the initial queue before refresh",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "5006fa8e429f2361622f5914d7a1de86bb1a3c9883bc2a1c4f4861f3d0841090"
+  },
+  {
+    "file": "finance-approval.png",
+    "step": 17,
+    "caption": "Finance \u00b7 Review the revised amount and receipt",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "6166f6bc41aa463798fe78672231a9859424fe3b8cc679af81fb9a1309ed9341"
+  },
+  {
+    "file": "request-history.png",
+    "step": 18,
+    "caption": "Employee \u00b7 Confirm approval of version two",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "3a843aa1bac97bb60d3058c6c2afa5f2e059e082af0be040c8305174d2087a90"
+  },
+  {
+    "file": "employee-dashboard.png",
+    "step": 19,
+    "caption": "Employee \u00b7 Review the totals",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "e2a303b5a662e99faa12a87a5e38c0643020f523f341d43cffb8bfe8ec921eda"
+  },
+  {
+    "file": "inbox.png",
+    "step": 20,
+    "caption": "Employee \u00b7 Check delivered notifications",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "c04feaa0f45dee23c93b558b1daa889d1ec3553d2d14292f65a6c51b4f8356a3"
+  },
+  {
+    "file": "admin.png",
+    "step": 21,
+    "caption": "Admin \u00b7 Inspect policy and account controls",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "4a9f9a2dfec5bda03a9addd15b4251bde9ffea015d285d32d3d1b2b2e104ea5e"
+  },
+  {
+    "file": "policy-management.png",
+    "step": 22,
+    "caption": "Admin \u00b7 Enable a seasonal policy",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "2cc95273eb0feeba28362e20eb0db53ee09719450f4235fc781d5aceed91effa"
+  },
+  {
+    "file": "audit-history.png",
+    "step": 23,
+    "caption": "Admin \u00b7 Compare budget and monthly estimates",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "70aa304bf42f7815549bc20bb6f1f7b467831cfeaed1846f5a7d4553ff3e9547"
+  },
+  {
+    "file": "finance-audit.png",
+    "step": 24,
+    "caption": "Admin \u00b7 Locate the finance decision in the audit trail",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "bc78a0da317858d65cd679d68ab4883f6df9d1989e8efcb916e0aa6b4bd87fdf"
+  },
+  {
+    "file": "rejected.png",
+    "step": 25,
+    "caption": "Employee \u00b7 Review a separate rejected request",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "d19a4d9c2da31c0dd6741b94f19dbeb44ef20aebd70b6f41f22f935a6b4013be"
+  },
+  {
+    "file": "revoked.png",
+    "step": 26,
+    "caption": "Employee \u00b7 Refresh after access revocation and receive HTTP 401",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "4d070845eceac881bc07d5c773198f0faeb67bf84f2cbd84d122b19da7bb55af"
+  },
+  {
+    "file": "mobile-overview.png",
+    "step": 27,
+    "caption": "Employee \u00b7 Check the initial dashboard on mobile",
+    "width": 390,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "fcb8c4d07953dc172d427a0f4a29263bb09fd1c0d8f0d8fe6beceb71be3238c6"
+  },
+  {
+    "file": "mobile-trip.png",
+    "step": 28,
+    "caption": "Employee \u00b7 Enter the trip on mobile",
+    "width": 390,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "c3784e8a9e7cdf65a619c7c291bc7d27e1699e455965fb7779396d3077f37652"
+  },
+  {
+    "file": "mobile-history.png",
+    "step": 29,
+    "caption": "Employee \u00b7 Reopen approved history on mobile",
+    "width": 390,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "10f1d63020ce7ba295356f2ae444a48c8d240f29dabcfa02b6776f2d8b959dc1"
+  },
+  {
+    "file": "mobile-report.png",
+    "step": 30,
+    "caption": "Admin \u00b7 Read the budget on mobile",
+    "width": 390,
+    "height": 945,
+    "sourceReference": "2c1aaae",
+    "origin": "local PostgreSQL",
+    "sha256": "c09a75b85197802884555f1e21336b8689bdd6d07df15d3d6838113d1f060a58"
+  }
+]
