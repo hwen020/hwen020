@@ -2,311 +2,311 @@
   {
     "file": "roles.png",
     "step": 1,
-    "caption": "Visitor \u00b7 Pick a role in isolated mode (cc24334)",
+    "caption": "Visitor \u00b7 Select an isolated demo role",
     "width": 1440,
     "height": 945,
     "sourceReference": "cc24334",
-    "origin": "local PostgreSQL",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
     "sha256": "9532873592f42dc0368a48b575638fde25d19c5583b8e27e8293872ba9028259"
   },
   {
-    "file": "sign-in.png",
-    "step": 2,
-    "caption": "Visitor \u00b7 Open the local sign-in form",
-    "width": 1440,
-    "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "d6a971a24391bcb07b3872a6e5433a3b51457276a8957ead10c837418122ba64"
-  },
-  {
     "file": "overview.png",
-    "step": 3,
+    "step": 2,
     "caption": "Employee \u00b7 Check the dashboard",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "115852d5dc345a540de3b057b87800ddd6e7e051c4db0878e32a70e8df61ab03"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "4945be76ee8a6b68c69315b937cb2facc14fddf445e3fd6e3b53f1bcf51442c2"
   },
   {
     "file": "create.png",
-    "step": 4,
+    "step": 3,
     "caption": "Employee \u00b7 Start a request",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "87eb29310fdabc69b40256214dec32429bca153fba27ce5752301e925bdc7538"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "cf5aa9ad739653dfaac1fd1589e92fd267dc0be71c7b6740b92b3a29e5e48a33"
   },
   {
     "file": "new-travel-request.png",
-    "step": 5,
+    "step": 4,
     "caption": "Employee \u00b7 Estimate the Harbor City trip",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "6b88c968fc1bcfe493439a6802a41638afd3a7af168b678e796c678f79a0f0bc"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "70d6c993f215239f466504128212eb56d18b214d796163b5e195ece7a6ab2e9d"
   },
   {
     "file": "add-item.png",
-    "step": 6,
+    "step": 5,
     "caption": "Employee \u00b7 Open expense entry",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "43d61dd4e7026c2c694c76a1103445a53f6aa7615fbc6e8940c1baa50e0072ac"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "242e7dac316a71012a87133b8d9675a00b5a73c13a54e0d0d7176d954e2e6c0a"
   },
   {
     "file": "receipt.png",
-    "step": 7,
+    "step": 6,
     "caption": "Employee \u00b7 Attach a synthetic rail receipt",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "94b3a5eb2568ccf574598c669576d8165f10546b7ee45a042f3ce6bcf889ff40"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "6579629765ad945b0da261d3557cb0c284ddfd1ed6e1da011d5c8b8795fc7c79"
   },
   {
     "file": "expense-items.png",
-    "step": 8,
+    "step": 7,
     "caption": "Employee \u00b7 Correct the item to $72.50",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "c6bcca14b54c796945cbeb75be67b6a3163e1e6cdde0c3ddd6cc3368298708ed"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "f9b0602e03b442fe31ac53d6acaac61784b2283c2deaa6fa364467acacc41a89"
   },
   {
     "file": "submitted.png",
-    "step": 9,
+    "step": 8,
     "caption": "Employee \u00b7 Submit the combined request",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "3d76de04783b22a9443ba74fdbd52bf6e31940e11e85581e85bcb250a5706baa"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "bd878a5f15c7bb471b810b00b1573aa67f59f318d3e321c998a4237a69bcf0b4"
   },
   {
     "file": "manager-queue.png",
-    "step": 10,
+    "step": 9,
     "caption": "Manager \u00b7 Inspect the initial queue before refresh",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "5f2f1b3bfa1ae6ab333da794c213c7fb74c0e0e86b9dd7496846c6a6e9031cfc"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "24c445de0905a3b88f28101f0e0af56f8fcc26e0e4b8c3272e4cda5002ac2f2a"
   },
   {
     "file": "manager-approval.png",
-    "step": 11,
+    "step": 10,
     "caption": "Manager \u00b7 Review the trip and receipt",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "8bbedac785bdb3708b4870665dd90854b644f78033837254ed7105a6413851db"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "bb34f36020e03bed3e1b8ecc520fa3cab5545a8d115f8cd0d724dba22bc72a8e"
   },
   {
     "file": "revision-note.png",
-    "step": 12,
+    "step": 11,
     "caption": "Manager \u00b7 Ask for revised dates",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "ca40596da8e08041715a368dbd32965e3c729d6aa60ce9adeab8be7ffd9c158b"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "a37ec250c4e46d58af75590e8dc4c01a909f74c708deb0de946b4085ae8b9e1b"
   },
   {
     "file": "returned.png",
-    "step": 13,
+    "step": 12,
     "caption": "Employee \u00b7 Read the return reason",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "6888e4b81ac781eb3c26b981867dbce06caaf03494d5f600c52c08d0ea3c2b44"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "de9d0e398f4d638feb34ea984095a5d534783444d911270777bc27ad541d12e3"
   },
   {
     "file": "correction.png",
-    "step": 14,
+    "step": 13,
     "caption": "Employee \u00b7 Extend the trip by one day",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "ff38f4bfc4fcfa57bf4d62d01174292e2e511129e80a1b2b135a06206758e29e"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "b7def3642c93c9da0e6626627d495f76eba0a97b8f2c19cd1c42db0e4aae0ad0"
   },
   {
     "file": "resubmitted.png",
-    "step": 15,
+    "step": 14,
     "caption": "Manager \u00b7 Check the revised request",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "0fcd002d81c3639ad48c50d52504ae972ec99a6554658e6f4e474eb075df25c5"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "b798b9f0fdfc6c30ed29b88feb457808f864472bea1b647983a50bf66c0fa3c8"
   },
   {
     "file": "manager-approved.png",
-    "step": 16,
+    "step": 15,
     "caption": "Employee \u00b7 Confirm routing to Finance",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "a9787ac948b312ece859c94fe5a58d014e6d8827d8cc943409a51708128ad08a"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "5eefc3586e820b606f83c6f379324aab594506f8b9cb7ae73e5b21640bca20e6"
   },
   {
     "file": "finance-queue.png",
-    "step": 17,
+    "step": 16,
     "caption": "Finance \u00b7 Inspect the initial queue before refresh",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "5006fa8e429f2361622f5914d7a1de86bb1a3c9883bc2a1c4f4861f3d0841090"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "32bed495d8ac48eeff40e46729572d5adbe7251ef5c3705ba0ff9394f995c4ed"
   },
   {
     "file": "finance-approval.png",
-    "step": 18,
+    "step": 17,
     "caption": "Finance \u00b7 Review the revised amount and receipt",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "6166f6bc41aa463798fe78672231a9859424fe3b8cc679af81fb9a1309ed9341"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "a8801f144170477de31d9eade08d5438af53736381469e53841242cffd7ee5a1"
   },
   {
     "file": "request-history.png",
-    "step": 19,
+    "step": 18,
     "caption": "Employee \u00b7 Confirm approval of version two",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "3a843aa1bac97bb60d3058c6c2afa5f2e059e082af0be040c8305174d2087a90"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "39a83d8203c5a3735992b32fdf292cea1a433bcdbaab51a2cdbc7bc13fcb9bb3"
   },
   {
     "file": "employee-dashboard.png",
-    "step": 20,
+    "step": 19,
     "caption": "Employee \u00b7 Review the totals",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "e2a303b5a662e99faa12a87a5e38c0643020f523f341d43cffb8bfe8ec921eda"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "176d4f5c11c1d7af0070bb71390f69da57a421ab2a3d52262d1e6e0ab03ae870"
   },
   {
     "file": "inbox.png",
-    "step": 21,
+    "step": 20,
     "caption": "Employee \u00b7 Check delivered notifications",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "c04feaa0f45dee23c93b558b1daa889d1ec3553d2d14292f65a6c51b4f8356a3"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "3d2b2779c0dfd85506e67246d0c32acff510f9b87107545a705fcb1b088e712e"
   },
   {
     "file": "admin.png",
-    "step": 22,
+    "step": 21,
     "caption": "Admin \u00b7 Inspect policy and account controls",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "4a9f9a2dfec5bda03a9addd15b4251bde9ffea015d285d32d3d1b2b2e104ea5e"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "4278126eb7f8a6e873c924654b5ac8c0fd268a26a8721d30c6e02f25267b494b"
   },
   {
     "file": "policy-management.png",
-    "step": 23,
+    "step": 22,
     "caption": "Admin \u00b7 Enable a seasonal policy",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "2cc95273eb0feeba28362e20eb0db53ee09719450f4235fc781d5aceed91effa"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "702b52cd69d9e086cbced01bc3ef7f52e036a3b9d8031086c7886602b7a3f473"
   },
   {
     "file": "audit-history.png",
-    "step": 24,
+    "step": 23,
     "caption": "Admin \u00b7 Compare budget and monthly estimates",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "70aa304bf42f7815549bc20bb6f1f7b467831cfeaed1846f5a7d4553ff3e9547"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "1f90ce0519d9af3d35f073457407a64dcd0c6d9dde291cf9a7a89baa56c2cad2"
   },
   {
     "file": "finance-audit.png",
-    "step": 25,
+    "step": 24,
     "caption": "Admin \u00b7 Locate the finance decision in the audit trail",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "bc78a0da317858d65cd679d68ab4883f6df9d1989e8efcb916e0aa6b4bd87fdf"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "1366f13a06292c5f32c21f1ba7fb07eda9664394329d98e245adcc830c1b2703"
   },
   {
     "file": "rejected.png",
-    "step": 26,
+    "step": 25,
     "caption": "Employee \u00b7 Review a separate rejected request",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "d19a4d9c2da31c0dd6741b94f19dbeb44ef20aebd70b6f41f22f935a6b4013be"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "8e5eada0e6037522adfeadeb180131e448887673f58b5c803f6fec4f41726ae9"
   },
   {
     "file": "revoked.png",
-    "step": 27,
-    "caption": "Employee \u00b7 Refresh after access revocation and receive HTTP 401",
+    "step": 26,
+    "caption": "Employee \u00b7 Sign in after revocation and receive HTTP 401",
     "width": 1440,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "4d070845eceac881bc07d5c773198f0faeb67bf84f2cbd84d122b19da7bb55af"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "c63a8ede4a5398f2872ac41675767b4fbbab691b5ef7b4de568e474a08589a94"
   },
   {
     "file": "mobile-overview.png",
-    "step": 28,
+    "step": 27,
     "caption": "Employee \u00b7 Check the initial dashboard on mobile",
     "width": 390,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "fcb8c4d07953dc172d427a0f4a29263bb09fd1c0d8f0d8fe6beceb71be3238c6"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "ddfbe66d804711b693a5416dbf2487d62d3eb8f0c3010e27c99d6231476813db"
   },
   {
     "file": "mobile-trip.png",
-    "step": 29,
+    "step": 28,
     "caption": "Employee \u00b7 Enter the trip on mobile",
     "width": 390,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "c3784e8a9e7cdf65a619c7c291bc7d27e1699e455965fb7779396d3077f37652"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "cb222d1291a696be7cf5efb6f0b4b6358442f9a79d2d2990ed8c73838cb7df60"
   },
   {
     "file": "mobile-history.png",
-    "step": 30,
+    "step": 29,
     "caption": "Employee \u00b7 Reopen approved history on mobile",
     "width": 390,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "10f1d63020ce7ba295356f2ae444a48c8d240f29dabcfa02b6776f2d8b959dc1"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "e2c382429690f6ccfaf2e49dd2038d83f2e2fbcb500447aeb3a91d878e85f9b3"
   },
   {
     "file": "mobile-report.png",
-    "step": 31,
+    "step": 30,
     "caption": "Admin \u00b7 Read the budget on mobile",
     "width": 390,
     "height": 945,
-    "sourceReference": "2c1aaae",
-    "origin": "local PostgreSQL",
-    "sha256": "c09a75b85197802884555f1e21336b8689bdd6d07df15d3d6838113d1f060a58"
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "83b76967eae56906115946d505b9e1e17228cde3edb782976b4480ad21faa2f7"
+  },
+  {
+    "file": "restart.png",
+    "step": 31,
+    "caption": "Employee \u00b7 Recover the approved trip after a Render restart",
+    "width": 1440,
+    "height": 945,
+    "sourceReference": "cc24334",
+    "origin": "https://travel-desk-isolated-preview.onrender.com/",
+    "sha256": "755486bc2286bc2201415423c1a721ffc0c933a3690c961191b50eb0069e6998"
   }
 ]

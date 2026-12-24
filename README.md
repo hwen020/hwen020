@@ -10,7 +10,7 @@ I’m a software engineer with more than two years of professional experience in
 
 ## Selected projects
 
-**Travel Desk — Enterprise Travel & Expense Management System with Dual Architecture** compares Microsoft Power Platform with a Node.js and PostgreSQL implementation. Follow a receipt through revision, approval and audit in four authenticated roles. [Walkthrough](https://hwen020.github.io/hwen020/travel.html) · [Source](https://github.com/hwen020/travel-desk-power-platform) · [Local demo](https://github.com/hwen020/travel-desk-power-platform/blob/main/docs/DEMO_DEPLOYMENT.md)
+**Travel Desk — Enterprise Travel & Expense Management System with Dual Architecture** compares Microsoft Power Platform with a Node.js and PostgreSQL implementation. Follow a receipt through revision, approval and audit in four authenticated roles. [Walkthrough](https://hwen020.github.io/hwen020/travel.html) · [Source](https://github.com/hwen020/travel-desk-power-platform) · [Try Travel Desk](https://travel-desk-isolated-preview.onrender.com/)
 
 **Messenger** delivers private and group conversations over WebSockets with searchable PostgreSQL history. [Try Messenger](https://hwen020-chatflow-messenger-demo-4olx.onrender.com) · [Walkthrough](https://hwen020.github.io/hwen020/messenger.html) · [Source](https://github.com/hwen020/Chat-Demo/tree/main/apps/messenger)
 
