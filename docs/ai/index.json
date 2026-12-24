@@ -5,9 +5,9 @@
     "caption": "Visitor \u00b7 Check the demo notice",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-ai-demo-4olx.onrender.com",
-    "sha256": "3c31eba3263905a6147940bd00f606db67525a870afaa08a75d6c98347679480"
+    "sha256": "09bb6faa34a17618e92e7b0dbbc2da3a5592ed72b28b103d5621d9dff09607d2"
   },
   {
     "file": "home.png",
@@ -15,9 +15,9 @@
     "caption": "Pilot \u00b7 Open the mock workspace",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-ai-demo-4olx.onrender.com",
-    "sha256": "3e2fdb90be3d6a1b82b7120703fd79efece56d403987ecf0c27325e12afe90da"
+    "sha256": "3bfdc2fe2066ad0f3be07164bcb5399de697d03de55022a8061fbfe4044f0368"
   },
   {
     "file": "new.png",
@@ -25,9 +25,9 @@
     "caption": "Pilot \u00b7 Name a new conversation",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-ai-demo-4olx.onrender.com",
-    "sha256": "6bd635aee01c24f2a1de6b37f7c47e003a8aad184b3b19f1db1aaeb89c19a697"
+    "sha256": "704889a1bb51ca18225a8225d77bfcd0798cfab2a48a64efd8c2964f82d212c3"
   },
   {
     "file": "stream.png",
@@ -35,9 +35,9 @@
     "caption": "Pilot \u00b7 Watch a partial reply",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-ai-demo-4olx.onrender.com",
-    "sha256": "ae3ca90f348790f8930ea885e0ff3b03b9915a10a5c4a25c2d73ed11d8244ded"
+    "sha256": "3dd4785946c33dd103a8e07c930fc8317a9a32ed572fac5be44081b4013fa33a"
   },
   {
     "file": "markdown.png",
@@ -45,9 +45,9 @@
     "caption": "Pilot \u00b7 Read the completed Markdown response",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-ai-demo-4olx.onrender.com",
-    "sha256": "f161a36cadd7e43689ef81081c33da0a8514beaeda17ae999cffb382e241b962"
+    "sha256": "161300b4f9c6cd77f0018254773396d574587d0aa067c0c602c211521a1f8bf7"
   },
   {
     "file": "follow-up.png",
@@ -55,9 +55,9 @@
     "caption": "Pilot \u00b7 Ask a second question",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-ai-demo-4olx.onrender.com",
-    "sha256": "6dfb0efb6a617f5a3a8ae0eb5e3b15d4235cbd4fc251295c7105040ce5342bcd"
+    "sha256": "b3c48e2eceb56774ac531bb4aa0af4f2dbf143903d042003335895ea6abc6188"
   },
   {
     "file": "history.png",
@@ -65,9 +65,9 @@
     "caption": "Pilot \u00b7 Reload both turns",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-ai-demo-4olx.onrender.com",
-    "sha256": "270ecadfe2857549f36b916ae93dc095d62a27c624ef3d03e7bdba3110438564"
+    "sha256": "32bb6fc4752b37f489f2eb3a26624430ec8705827b44ff15466958c8a2dde05d"
   },
   {
     "file": "search.png",
@@ -75,9 +75,9 @@
     "caption": "Pilot \u00b7 Filter by conversation title",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-ai-demo-4olx.onrender.com",
-    "sha256": "278d1d8b9c5109cb8de2628dc9ce99ed1e1cac7a48d23d2fd2af6aca4063eb06"
+    "sha256": "f0aff1e8170b5c70d887785992d9662a7937113512f66cd0338057e292337e3c"
   },
   {
     "file": "mobile.png",
@@ -85,9 +85,9 @@
     "caption": "Pilot \u00b7 Review the thread on mobile",
     "width": 390,
     "height": 844,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-ai-demo-4olx.onrender.com",
-    "sha256": "b62fb2da6aa4b141afd29d208a5a0dee99457df9dd1336a4e93c3b6838527f78"
+    "sha256": "23ca04a00af39e11322584cff6faa3cbb4a214b7a58ab858faceebbbe27ecfa1"
   },
   {
     "file": "stop.png",
@@ -95,8 +95,8 @@
     "caption": "Pilot \u00b7 Stop a reply before retrying",
     "width": 390,
     "height": 844,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-ai-demo-4olx.onrender.com",
-    "sha256": "344d4b117d1133a721ef7a0cb905ffc14d3eaf4894ef44843690f9a19c768cd4"
+    "sha256": "838084900e4675ffddf570187f4413b55508e947ef7662f229a76a647f4dd8b2"
   }
 ]

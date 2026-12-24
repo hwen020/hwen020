@@ -5,9 +5,9 @@
     "caption": "Visitor \u00b7 Open the synthetic demo",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-messenger-demo-4olx.onrender.com",
-    "sha256": "7084bc2de485106623095421af377a537cd8369717f17edf8b1b7c6a98a2d3a7"
+    "sha256": "764001de93d7403ae15ec3ffcc3fa7d0128aad4763152053777ea4bf7f7b371b"
   },
   {
     "file": "home.png",
@@ -15,9 +15,9 @@
     "caption": "Alex \u00b7 Start with an empty inbox",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-messenger-demo-4olx.onrender.com",
-    "sha256": "504137d941bf3b9325e1f8a36e394109352c28cf276c2c5d6931d76fe94339bc"
+    "sha256": "d42b2b0ac616fbc3aeff64788f8131ad0b8bcd0d794b49901fcf9fae19dcd769"
   },
   {
     "file": "contact.png",
@@ -25,9 +25,9 @@
     "caption": "Alex \u00b7 Enter Sam\u2019s test address",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-messenger-demo-4olx.onrender.com",
-    "sha256": "681723bbc9913b368664482066ce449fafa964f4a2f53c28cee1126e3cf560de"
+    "sha256": "55ae9ab3a682ce4707bc5c2e8590c9cf69743ffc736ac2225a946a332bb09774"
   },
   {
     "file": "sent.png",
@@ -35,9 +35,9 @@
     "caption": "Alex \u00b7 Send a meeting invitation",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-messenger-demo-4olx.onrender.com",
-    "sha256": "284690c000e824b83d879f300dc96a825c60babb2089ade0f843a6d271b0627d"
+    "sha256": "f1792777eb29b1c5b0f0acd805e7703778200ced786e268b7371b11225cf1dac"
   },
   {
     "file": "received.png",
@@ -45,9 +45,9 @@
     "caption": "Sam \u00b7 Receive the message live",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-messenger-demo-4olx.onrender.com",
-    "sha256": "5d2f2790d49cccd7372bd065d575ec79e9d2cd12e5b6f3863173208fedb5e9d1"
+    "sha256": "bb38a1c21a88ce0558d42256b8f4dd3c812fcba6f50f9497ee34d426806f550e"
   },
   {
     "file": "reply.png",
@@ -55,9 +55,9 @@
     "caption": "Alex \u00b7 See Sam\u2019s reply",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-messenger-demo-4olx.onrender.com",
-    "sha256": "1fb748416c1b936f8103065482591ddf5e871714976af126b7a5dcf08f591b2d"
+    "sha256": "4a3fed5f30f3e3e892f58d68ec04fce41ec0712ce23d6699e808c96d98070f7c"
   },
   {
     "file": "history.png",
@@ -65,9 +65,9 @@
     "caption": "Alex \u00b7 Reload and find the agenda",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-messenger-demo-4olx.onrender.com",
-    "sha256": "580fde63befa93516086403a2286ed3682c99d9e5784f8eb5100ea7efeff310b"
+    "sha256": "236d42e8423f8538ace327df926b1db9fbe4b13babdaa562858988ffe0fe75a8"
   },
   {
     "file": "group.png",
@@ -75,9 +75,9 @@
     "caption": "Avery \u00b7 Filter chats and receive a group message",
     "width": 1440,
     "height": 940,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-messenger-demo-4olx.onrender.com",
-    "sha256": "236753358ce2fc20c56600b87e673d38795253ea4f2f61b206c75bba820ceb17"
+    "sha256": "1691adb63d7fcc2b3ff2b72c6b642f8a34fd906a118b9f90546ce264d48220d8"
   },
   {
     "file": "mobile.png",
@@ -85,8 +85,8 @@
     "caption": "Sam \u00b7 Review the conversation on mobile",
     "width": 390,
     "height": 844,
-    "sourceReference": "e6100c3",
+    "sourceReference": "1de8702",
     "origin": "https://hwen020-chatflow-messenger-demo-4olx.onrender.com",
-    "sha256": "5d08df73cbd86069cbf7bafef7997ba12d7e6e52732c761cac9e2c6599840ae2"
+    "sha256": "a7a54074bae6678d54b80b52c3175062060391ffe4fbb4002b6a81382e4b2900"
   }
 ]
